@@ -17,6 +17,12 @@ python run.py --fetch-holdout
 
 The first run produces model predictions for a synthetic command. The replay command fetches the bench archive from its original publisher, checks the archive digest and evaluates the fits against the author's 35 held-out P=8 runs. Mean per-trial joint-angle MAE was 1.5302° for M1 and 1.1373° for M6. M6 had lower MAE on 20 of 35 runs. [Per-trial replay report](example/verification.json) · [Measurement conditions and manifest](example/manifest.json).
 
+## One measured trajectory and its replay
+
+![Third-party ST3025 encoder trace and Phynectra BAM M6 replay for one position-control bench trial. The two traces closely overlap. The panel shows the mean per-trial angle MAE across 35 held-out trials.](./st3025-bench-replay.png)
+
+The trace uses a 0.528 kg load at 12.2 V and P = 8. The bench image is an illustration. The 1.53° (M1) and 1.14° (M6) figures summarize all 35 held-out trials from the documented single-joint setup. [View the per-trial results](example/verification.json) or [request a model for a different part or condition](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=buy-model&entry=simulation&utm_source=github&lp=simulation&v=outcome&utm_campaign=round1_us_sg&utm_content=m01_post_07).
+
 ## Sources and rights
 
 - [BAM source and parameters at commit 279c4828](https://github.com/Rhoban/bam/tree/279c4828c466e7e19b631c45203b0e3582be9869) and [upstream Apache-2.0 license](https://github.com/Rhoban/bam/blob/279c4828c466e7e19b631c45203b0e3582be9869/LICENSE). Credit BAM contributors, including Theo Moore-Calters for ST3025 work. The bundled [BAM license](example/LICENSE-BAM.txt) and [NOTICE](example/NOTICE.txt) identify the upstream files and their provenance.
