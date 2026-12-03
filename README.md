@@ -6,21 +6,21 @@ Phynectra Robotics is developing physical assets that robot teams can bring into
 
 ## Try it
 
-1. Select **Download ST3025 kit** on the example page and extract the archive.
-2. Use Python 3.12, create and activate an isolated environment, then run the commands below from the extracted directory.
+Use **Code → Download ZIP** or clone this public repository. No Phynectra account is needed for this copy. Use Python 3.12 and activate a virtual environment before running the commands below.
 
 ```sh
+cd example
 python -m pip install -r requirements.txt
 python run.py
 python run.py --fetch-holdout
 ```
 
-The first run produces model predictions for a synthetic command. The replay command fetches the bench archive from its original publisher, checks the archive digest and evaluates the fits against the author's 35 held-out P=8 runs. Mean per-trial joint-angle MAE was 1.5302° for M1 and 1.1373° for M6. M6 had lower MAE on 20 of 35 runs. [Machine-readable replay report](https://robotasset.qinhuanfireflyhk.chatgpt.site/downloads/waveshare-st3025-verification.json)
+The first run produces model predictions for a synthetic command. The replay command fetches the bench archive from its original publisher, checks the archive digest and evaluates the fits against the author's 35 held-out P=8 runs. Mean per-trial joint-angle MAE was 1.5302° for M1 and 1.1373° for M6. M6 had lower MAE on 20 of 35 runs. [Per-trial replay report](example/verification.json) · [Measurement conditions and manifest](example/manifest.json).
 
 ## Sources and rights
 
-- [BAM source and parameters at commit 279c4828](https://github.com/Rhoban/bam/tree/279c4828c466e7e19b631c45203b0e3582be9869) and [upstream Apache-2.0 license](https://github.com/Rhoban/bam/blob/279c4828c466e7e19b631c45203b0e3582be9869/LICENSE). Credit BAM contributors, including Theo Moore-Calters for ST3025 work. The official runnable kit carries the upstream licence and its NOTICE.
-- [Original bench release](https://github.com/i1Cps/duck_mini_pro_headless/releases/tag/st3025-bam-data-v1), published by i1Cps. This reference links to the separately published archive.
+- [BAM source and parameters at commit 279c4828](https://github.com/Rhoban/bam/tree/279c4828c466e7e19b631c45203b0e3582be9869) and [upstream Apache-2.0 license](https://github.com/Rhoban/bam/blob/279c4828c466e7e19b631c45203b0e3582be9869/LICENSE). Credit BAM contributors, including Theo Moore-Calters for ST3025 work. The bundled [BAM license](example/LICENSE-BAM.txt) and [NOTICE](example/NOTICE.txt) identify the upstream files and their provenance.
+- [Original bench release](https://github.com/i1Cps/duck_mini_pro_headless/releases/tag/st3025-bam-data-v1), published by i1Cps. The original measurements remain at the upstream release. This repository includes derived predictions and software replay results.
 - [Waveshare part documentation](https://www.waveshare.com/wiki/ST3025_Servo). This is the source for manufacturer specifications.
 - Phynectra performed the software replay under its former project name, RobotAsset. The bench records describe the fixture and position-control settings, including a supply setting of 11.8–12.2 V. Hardware and firmware revisions are unspecified. The evidence covers single-joint angle response under the documented conditions. Whole-robot behavior, power and thermal performance require separate validation.
 
