@@ -1,0 +1,14 @@
+Waveshare ST3025 identifiable actuator parameter files
+BAM contributors, including the ST3025 work by Theo Moore-Calters.
+
+The unmodified models/m1.json and models/m6.json, and the fixture geometry
+generated from BAM's testbench implementation, are derived from
+Rhoban/bam, commit 279c4828c466e7e19b631c45203b0e3582be9869.
+The upstream Apache-2.0 text is included as LICENSE-BAM.txt.
+
+RobotAsset added the runnable adapter, two generated command simulations,
+source metadata and a software replay on the authors' documented holdout.
+The original i1Cps experimental data and Waveshare CAD are source-linked.
+
+Phynectra Robotics is the current distribution brand for this package.
+RobotAsset identifies the original project that produced the software replay.

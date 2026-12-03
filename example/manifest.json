@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "id": "waveshare-st3025",
+  "manufacturer": "Waveshare",
+  "model": "ST3025 Servo",
+  "sku": "24702",
+  "interface": {"type": "TTL serial bus", "default_baud": 1000000, "supply_range_v": [6, 12.6]},
+  "envelope_mm": [40, 20, 40],
+  "rated_condition_v": 12,
+  "engine": {"name": "MuJoCo", "version": "3.3.7", "python": "3.12", "bam": "1.0.3", "entrypoint": "run.py"},
+  "deliverables": {
+    "source": "https://www.waveshare.com/wiki/ST3025_Servo",
+    "archive": "/downloads/waveshare-st3025.zip",
+    "verification": "/downloads/waveshare-st3025-verification.json",
+    "preview": "/downloads/waveshare-st3025-simulation.json"
+  },
+  "model_source": {
+    "license": "Apache-2.0",
+    "upstream": "https://github.com/Rhoban/bam/tree/279c4828c466e7e19b631c45203b0e3582be9869/bam/params/waveshare_st3025",
+    "files": ["models/m1.json", "models/m6.json"],
+    "copyright": "BAM contributors, including ST3025 contributor Theo Moore-Calters"
+  },
+  "measurement_source": {
+    "type": "third_party_public_measurement",
+    "project": "i1Cps/duck_mini_pro_headless",
+    "release": "https://github.com/i1Cps/duck_mini_pro_headless/releases/tag/st3025-bam-data-v1",
+    "sha256": "ae103fe4f05d825005944a860c5de0a0505cd629698b3b54f1f8ff0404120017",
+    "distribution": "source_link",
+    "firmware_version": null,
+    "hardware_revision": null,
+    "supply_setting_range_v": [11.8, 12.2],
+    "controller": "Position control, I=D=0, speed and acceleration profile disabled; P=8 author holdout",
+    "units": {"position": "rad", "speed": "rad/s", "time": "s", "mass": "kg", "length": "m"}
+  },
+  "limits": ["Pendulum only", "BAM voltage-controller approximation", "No full-robot transfer, power or thermal validation", "No measured distribution for domain randomization"]
+}

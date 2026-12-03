@@ -1,0 +1,470 @@
+{
+  "evidence": "robotasset_software_replay",
+  "source": "https://github.com/i1Cps/duck_mini_pro_headless/releases/download/st3025-bam-data-v1/waveshare_st3025_raw.zip",
+  "sha256": "ae103fe4f05d825005944a860c5de0a0505cd629698b3b54f1f8ff0404120017",
+  "engine": "MuJoCo 3.3.7",
+  "holdout_kp": 8,
+  "step_s": 0.005,
+  "trials": [
+    {
+      "file": "waveshare_st3025_m0.004_L0.157_kp8_lift_and_drop_r1_20260709_005136.json",
+      "samples": 1200,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.157,
+      "supply_v": 11.9,
+      "trajectory": "lift_and_drop",
+      "mae_deg": {
+        "m1": 0.28836,
+        "m6": 0.21924
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.157_kp8_nothing_r1_20260709_005136.json",
+      "samples": 1200,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.157,
+      "supply_v": 11.9,
+      "trajectory": "nothing",
+      "mae_deg": {
+        "m1": 0.0,
+        "m6": 0.0
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.157_kp8_sin_sin_r1_20260709_005136.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.157,
+      "supply_v": 11.9,
+      "trajectory": "sin_sin",
+      "mae_deg": {
+        "m1": 0.51393,
+        "m6": 0.40335
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.157_kp8_sin_time_square_r1_20260709_005136.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.157,
+      "supply_v": 11.9,
+      "trajectory": "sin_time_square",
+      "mae_deg": {
+        "m1": 2.76698,
+        "m6": 2.82038
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.157_kp8_up_and_down_r1_20260709_005136.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.157,
+      "supply_v": 11.9,
+      "trajectory": "up_and_down",
+      "mae_deg": {
+        "m1": 0.26406,
+        "m6": 0.20106
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.208_kp8_lift_and_drop_r1_20260709_032312.json",
+      "samples": 1200,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.208,
+      "supply_v": 11.8,
+      "trajectory": "lift_and_drop",
+      "mae_deg": {
+        "m1": 0.66287,
+        "m6": 0.68059
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.208_kp8_nothing_r1_20260709_032312.json",
+      "samples": 1200,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.208,
+      "supply_v": 11.8,
+      "trajectory": "nothing",
+      "mae_deg": {
+        "m1": 0.0,
+        "m6": 0.0
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.208_kp8_sin_sin_r1_20260709_032312.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.208,
+      "supply_v": 11.8,
+      "trajectory": "sin_sin",
+      "mae_deg": {
+        "m1": 0.51553,
+        "m6": 0.41225
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.208_kp8_sin_time_square_r1_20260709_032312.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.208,
+      "supply_v": 11.8,
+      "trajectory": "sin_time_square",
+      "mae_deg": {
+        "m1": 2.77237,
+        "m6": 2.80709
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.208_kp8_up_and_down_r1_20260709_032312.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.208,
+      "supply_v": 11.8,
+      "trajectory": "up_and_down",
+      "mae_deg": {
+        "m1": 0.27397,
+        "m6": 0.20857
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.272_kp8_lift_and_drop_r1_20260709_041744.json",
+      "samples": 1200,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.272,
+      "supply_v": 11.8,
+      "trajectory": "lift_and_drop",
+      "mae_deg": {
+        "m1": 0.81245,
+        "m6": 0.38216
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.272_kp8_nothing_r1_20260709_041744.json",
+      "samples": 1200,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.272,
+      "supply_v": 11.8,
+      "trajectory": "nothing",
+      "mae_deg": {
+        "m1": 0.0,
+        "m6": 0.0
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.272_kp8_sin_sin_r1_20260709_041744.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.272,
+      "supply_v": 11.8,
+      "trajectory": "sin_sin",
+      "mae_deg": {
+        "m1": 0.53585,
+        "m6": 0.43463
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.272_kp8_sin_time_square_r1_20260709_041744.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.272,
+      "supply_v": 11.8,
+      "trajectory": "sin_time_square",
+      "mae_deg": {
+        "m1": 2.7797,
+        "m6": 2.81674
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.004_L0.272_kp8_up_and_down_r1_20260709_041744.json",
+      "samples": 1199,
+      "mass_kg": 0.004,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.272,
+      "supply_v": 11.8,
+      "trajectory": "up_and_down",
+      "mae_deg": {
+        "m1": 0.30728,
+        "m6": 0.19703
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.205_kp8_lift_and_drop_r1_20260709_031039.json",
+      "samples": 1200,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.205,
+      "supply_v": 12.2,
+      "trajectory": "lift_and_drop",
+      "mae_deg": {
+        "m1": 2.52828,
+        "m6": 2.02602
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.205_kp8_nothing_r1_20260709_031039.json",
+      "samples": 1200,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.205,
+      "supply_v": 12.2,
+      "trajectory": "nothing",
+      "mae_deg": {
+        "m1": 0.0,
+        "m6": 0.0
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.205_kp8_sin_sin_r1_20260709_031039.json",
+      "samples": 1199,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.205,
+      "supply_v": 12.2,
+      "trajectory": "sin_sin",
+      "mae_deg": {
+        "m1": 1.15413,
+        "m6": 0.49299
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.205_kp8_sin_time_square_r1_20260709_031039.json",
+      "samples": 1200,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.205,
+      "supply_v": 12.2,
+      "trajectory": "sin_time_square",
+      "mae_deg": {
+        "m1": 2.95805,
+        "m6": 3.09948
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.205_kp8_up_and_down_r1_20260709_031039.json",
+      "samples": 1199,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.205,
+      "supply_v": 12.2,
+      "trajectory": "up_and_down",
+      "mae_deg": {
+        "m1": 1.40977,
+        "m6": 0.2019
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.271_kp8_lift_and_drop_r1_20260709_041103.json",
+      "samples": 1200,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.271,
+      "supply_v": 12.0,
+      "trajectory": "lift_and_drop",
+      "mae_deg": {
+        "m1": 3.45008,
+        "m6": 2.65289
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.271_kp8_nothing_r1_20260709_041103.json",
+      "samples": 1200,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.271,
+      "supply_v": 12.0,
+      "trajectory": "nothing",
+      "mae_deg": {
+        "m1": 0.08774,
+        "m6": 0.08774
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.271_kp8_sin_sin_r1_20260709_041103.json",
+      "samples": 1199,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.271,
+      "supply_v": 12.0,
+      "trajectory": "sin_sin",
+      "mae_deg": {
+        "m1": 1.67731,
+        "m6": 0.79231
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.271_kp8_sin_time_square_r1_20260709_041103.json",
+      "samples": 1199,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.271,
+      "supply_v": 12.0,
+      "trajectory": "sin_time_square",
+      "mae_deg": {
+        "m1": 3.30643,
+        "m6": 3.7082
+      }
+    },
+    {
+      "file": "waveshare_st3025_m0.528_L0.271_kp8_up_and_down_r1_20260709_041103.json",
+      "samples": 1199,
+      "mass_kg": 0.528,
+      "arm_mass_kg": 0.065,
+      "length_m": 0.271,
+      "supply_v": 12.0,
+      "trajectory": "up_and_down",
+      "mae_deg": {
+        "m1": 1.93615,
+        "m6": 0.40906
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.153_kp8_lift_and_drop_r1_20260709_003754.json",
+      "samples": 1200,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.153,
+      "supply_v": 12.1,
+      "trajectory": "lift_and_drop",
+      "mae_deg": {
+        "m1": 3.50532,
+        "m6": 2.72569
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.153_kp8_nothing_r1_20260709_003754.json",
+      "samples": 1200,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.153,
+      "supply_v": 12.1,
+      "trajectory": "nothing",
+      "mae_deg": {
+        "m1": 0.0014,
+        "m6": 0.0014
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.153_kp8_sin_sin_r1_20260709_003754.json",
+      "samples": 1199,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.153,
+      "supply_v": 12.1,
+      "trajectory": "sin_sin",
+      "mae_deg": {
+        "m1": 1.63123,
+        "m6": 0.56854
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.153_kp8_sin_time_square_r1_20260709_003754.json",
+      "samples": 1199,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.153,
+      "supply_v": 12.1,
+      "trajectory": "sin_time_square",
+      "mae_deg": {
+        "m1": 3.06383,
+        "m6": 3.09509
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.153_kp8_up_and_down_r1_20260709_003754.json",
+      "samples": 1199,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.046,
+      "length_m": 0.153,
+      "supply_v": 12.1,
+      "trajectory": "up_and_down",
+      "mae_deg": {
+        "m1": 2.03184,
+        "m6": 0.23304
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.2075_kp8_lift_and_drop_r1_20260709_025711.json",
+      "samples": 1200,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.2075,
+      "supply_v": 12.1,
+      "trajectory": "lift_and_drop",
+      "mae_deg": {
+        "m1": 3.1302,
+        "m6": 1.67116
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.2075_kp8_nothing_r1_20260709_025711.json",
+      "samples": 1200,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.2075,
+      "supply_v": 12.1,
+      "trajectory": "nothing",
+      "mae_deg": {
+        "m1": 0.24404,
+        "m6": 0.24404
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.2075_kp8_sin_sin_r1_20260709_025711.json",
+      "samples": 1199,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.2075,
+      "supply_v": 12.1,
+      "trajectory": "sin_sin",
+      "mae_deg": {
+        "m1": 2.81947,
+        "m6": 1.52908
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.2075_kp8_sin_time_square_r1_20260709_025711.json",
+      "samples": 1199,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.2075,
+      "supply_v": 12.1,
+      "trajectory": "sin_time_square",
+      "mae_deg": {
+        "m1": 3.5722,
+        "m6": 3.8404
+      }
+    },
+    {
+      "file": "waveshare_st3025_m1.082_L0.2075_kp8_up_and_down_r1_20260709_025711.json",
+      "samples": 1199,
+      "mass_kg": 1.082,
+      "arm_mass_kg": 0.055,
+      "length_m": 0.2075,
+      "supply_v": 12.1,
+      "trajectory": "up_and_down",
+      "mae_deg": {
+        "m1": 2.55618,
+        "m6": 0.84366
+      }
+    }
+  ],
+  "mean_trial_mae_deg": {
+    "m1": 1.5302,
+    "m6": 1.1373
+  },
+  "lower_mae_m6": 20
+}
