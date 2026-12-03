@@ -37,4 +37,8 @@ The chart uses source trial `waveshare_st3025_m0.528_L0.205_kp8_sin_sin_r1_20260
 - Explore early access to a shared library of physical assets and models. [Request library access](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=asset-library&entry=assets&utm_source=github&lp=assets&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme)
 - You can also email us with the asset or licensing option your team needs. [Contact Phynectra Robotics](mailto:contact@phynectra.com)
 
-If you run the ST3025 kit, you can log the result separately. [Report a run or integration](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=golden-trial&entry=part&part=waveshare-st3025&category=actuators&utm_source=github&lp=simulation&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme)
+If you run the ST3025 kit, you can log the result separately. [Report a run or integration](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=golden-trial&entry=part&part=waveshare-st3025&category=actuators&utm_source=github&lp=simulation&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme)
+
+## Contact
+
+[Phynectra Robotics website](https://robotasset.qinhuanfireflyhk.chatgpt.site/en) · [contact@phynectra.com](mailto:contact@phynectra.com)
