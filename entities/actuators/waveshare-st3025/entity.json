@@ -1,0 +1,85 @@
+{
+  "schema_version": "phynectra-entity-distribution/1",
+  "distribution_id": "waveshare-st3025",
+  "version": "2026-12-07.1",
+  "published_product_id": null,
+  "entity": {
+    "name": "Waveshare ST3025",
+    "manufacturer": "Waveshare",
+    "model": "ST3025",
+    "class": "serial-bus servo actuator",
+    "hardware_revision": null,
+    "firmware": null
+  },
+  "website": [
+    {
+      "kind": "entity",
+      "id": "waveshare-st3025",
+      "url": "https://phynectra.com/en/parts/waveshare-st3025"
+    }
+  ],
+  "conditions": {
+    "configuration": "single-joint bench",
+    "control_mode": "position",
+    "holdout_proportional_gain": 8,
+    "supply_range_V": [
+      11.8,
+      12.2
+    ],
+    "trial_load_kg": [
+      0.004,
+      0.528,
+      1.082
+    ],
+    "simulation_step_s": 0.005
+  },
+  "assets": [
+    {
+      "kind": "runnable_toolkit",
+      "engine": "MuJoCo 3.3.7",
+      "download_or_source": "https://github.com/phynectra/st3025-physical-asset/tree/2781abc5504d8bdca11b25ed2226a13e4426b8bd",
+      "revision": "2781abc5504d8bdca11b25ed2226a13e4426b8bd",
+      "file_rights": "Mixed; see SOURCES.md",
+      "handling": "use existing release"
+    },
+    {
+      "kind": "derived_per_trial_replay",
+      "url": "https://raw.githubusercontent.com/phynectra/st3025-physical-asset/2781abc5504d8bdca11b25ed2226a13e4426b8bd/example/verification.json",
+      "sha256": "98b564cdc7863acad45d0112833666d130fc3c171c403cb818a90f5aa5b84aca",
+      "handling": "source-linked",
+      "trials": 35,
+      "metric": "unweighted mean of per-trial angle MAEs",
+      "values": {
+        "unit": "deg",
+        "m1": 1.5302,
+        "m6": 1.137308,
+        "m6_trials_better": 20
+      }
+    },
+    {
+      "kind": "third_party_measurements",
+      "url": "https://github.com/i1Cps/duck_mini_pro_headless/releases/tag/st3025-bam-data-v1",
+      "revision": "st3025-bam-data-v1",
+      "handling": "source-linked",
+      "redistribution": "unknown"
+    },
+    {
+      "kind": "fit_parameters",
+      "url": "https://github.com/Rhoban/bam/tree/279c4828c466e7e19b631c45203b0e3582be9869",
+      "license": "Apache-2.0",
+      "revision": "279c4828c466e7e19b631c45203b0e3582be9869"
+    }
+  ],
+  "gaps": [
+    "hardware and firmware revision",
+    "validation of other devices and conditions",
+    "whole robot and thermal performance"
+  ],
+  "related_entities": [],
+  "contact": "contact@phynectra.com",
+  "distribution_terms": {
+    "documentation_and_metadata": "CC BY 4.0 for original Phynectra material in this entity directory",
+    "attribution": "Phynectra Robotics",
+    "scope": "See LICENSES.md for the included files and original third-party terms."
+  }
+}
