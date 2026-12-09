@@ -1,0 +1,111 @@
+{
+  "schema_version": "phynectra.open-asset/1",
+  "entity_id": "phynectra:entity:waveshare:24702",
+  "entity_slug": "waveshare-st3025",
+  "entity_version": "1",
+  "asset_id": "phynectra:robotics:waveshare-st3025-m6",
+  "asset_slug": "st3025-bam-m6",
+  "asset_version": "M05-A01-RC2",
+  "replay_evidence_id": "phynectra:m02:st3025-p8-replay-evidence",
+  "replay_evidence_version": "1",
+  "title": "Waveshare ST3025 — BAM M6 Dynamics Parameters & 35-Trial MuJoCo Holdout Replay",
+  "category": "actuators",
+  "manufacturer_or_brand": "Waveshare (SKU 24702; OEM manufacturing entity unconfirmed)",
+  "model": "ST3025",
+  "evidence_role": {
+    "manufacturer_specification": [
+      "Operating voltage: 6-12.6 V (12 V typical)",
+      "Stall torque: 3.92 N*m @ 12 V",
+      "No-load speed: 85 rpm @ 12 V",
+      "Interface: TTL serial bus, 1 Mbps default",
+      "Nominal envelope: 40 x 20 x 40 mm"
+    ],
+    "published_third_party_model_fit": [
+      "Rhoban BAM M6 actuator dynamics parameters (16 parameters, Apache-2.0, commit 279c4828c466e7e19b631c45203b0e3582be9869)"
+    ],
+    "phynectra_software_replay": [
+      "35-trial MuJoCo 3.3.7 software replay comparison of BAM M1 (mean trial MAE 1.5302 deg) vs. BAM M6 (mean trial MAE 1.1373 deg; M6 lower on 20/35 trials) against published P=8 pendulum holdout curves"
+    ],
+    "independent_phynectra_hardware_measurement": [],
+    "not_verified": [
+      "New independent physical bench measurements by Phynectra",
+      "Hardware revision and firmware revision of the tested unit",
+      "Manufacturing entity (OEM relationship to FEETECH is unconfirmed on record)",
+      "Thermal derating, multi-gain tuning, or whole-robot closed-loop validation"
+    ]
+  },
+  "operating_conditions": {
+    "fixture": "Single-axis pendulum holdout bench (phynectra:m02:st3025-p8-bench@1)",
+    "controller": "Position control, P=8, I=D=0, position profile disabled",
+    "supply_voltage_v": "11.8-12.2",
+    "replay_engine": "MuJoCo 3.3.7",
+    "replay_step_s": 0.005,
+    "trial_count": 35,
+    "trajectories": ["lift_and_drop", "nothing", "sin_sin", "sin_time_square", "up_and_down"],
+    "units_note": "Upstream bam_m6_params.json does not encode units; interpret via pinned Rhoban BAM runtime."
+  },
+  "known_limitations": [
+    "BAM M6 parameters are un-unitized JSON values valid only within the pinned BAM/MuJoCo actuator model implementation.",
+    "Replay evidence is a software comparison against published bench curves, not new physical testing.",
+    "Raw bench recording ZIP (waveshare_st3025_raw.zip) is EXCLUDED from redistribution because upstream redistribution rights are unverified; link only to original author release."
+  ],
+  "provenance": {
+    "bam_upstream": {
+      "attribution": "BAM contributors, including Theo Moore-Calters",
+      "repo": "https://github.com/Rhoban/bam",
+      "commit": "279c4828c466e7e19b631c45203b0e3582be9869",
+      "license": "Apache-2.0"
+    },
+    "raw_recordings_upstream_link_only": {
+      "attribution": "i1Cps",
+      "release_url": "https://github.com/i1Cps/duck_mini_pro_headless/releases/tag/st3025-bam-data-v1",
+      "expected_zip_sha256": "ae103fe4f05d825005944a860c5de0a0505cd629698b3b54f1f8ff0404120017",
+      "redistribution_status": "restricted_do_not_mirror"
+    },
+    "software_replay": {
+      "attribution": "Phynectra Robotics",
+      "source_id": "phynectra:m02:source-st3025-replay",
+      "license": "CC-BY-4.0"
+    }
+  },
+  "files": [
+    {
+      "path": "data/bam_m6_params.json",
+      "phynectra_resource_id": "phynectra:m02:st3025-bam-m6-json",
+      "phynectra_resource_version": "1",
+      "media_type": "application/json",
+      "sha256": "3517ebbede635a0b9e4f17f002cfd59ca9f40de4222278c03c3cbfdf7de9a4ed",
+      "license": "Apache-2.0",
+      "redistribution_status": "permitted_preserve_notice"
+    },
+    {
+      "path": "data/replay_verification.json",
+      "phynectra_resource_id": "phynectra:m02:st3025-replay-json",
+      "phynectra_resource_version": "1",
+      "media_type": "application/json",
+      "sha256": "98b564cdc7863acad45d0112833666d130fc3c171c403cb818a90f5aa5b84aca",
+      "license": "CC-BY-4.0",
+      "redistribution_status": "phynectra_authored_approved_2026-12-09"
+    }
+  ],
+  "excluded_files": [
+    {
+      "phynectra_resource_id": "phynectra:m02:st3025-raw-recordings",
+      "name": "waveshare_st3025_raw.zip",
+      "reason": "availability=restricted on Phynectra; upstream redistribution rights unverified. MUST NOT be included in GitHub or Hugging Face distributions."
+    }
+  ],
+  "rights": {
+    "package_metadata_license": "CC-BY-4.0",
+    "per_file_licenses": {
+      "data/bam_m6_params.json": "Apache-2.0",
+      "data/replay_verification.json": "CC-BY-4.0"
+    }
+  },
+  "phynectra_canonical_entry": {
+    "web_url": "https://phynectra.com/en/entities/waveshare-st3025?version=1",
+    "discovery_url": "https://phynectra.com/.well-known/phynectra.json",
+    "entity_api_url": "https://phynectra.com/api/v1/catalog/entities/waveshare-st3025?version=1",
+    "bam_asset_api_url": "https://phynectra.com/api/v1/catalog/knowledge/st3025-bam-m6?version=M05-A01-RC2"
+  }
+}

@@ -1,12 +1,15 @@
-# Phynectra Robotics / ST3025 reproducible example
+# Phynectra Robotics — Waveshare ST3025 Reproducible Simulation & Replay Kit
 
-Phynectra Robotics is developing physical assets that robot teams can bring into simulation and hardware decisions. The proposed model package combines an executable model with traceable measurements, test conditions and replay evidence. The ST3025 reference is available to run today. Wider model and measurement coverage is open for early requests.
+Reproducible MuJoCo 3.3.7 simulation example, pinned BAM actuator parameters (`M1` / `M6`), and 35-trial single-axis holdout software replay for the **Waveshare ST3025** serial-bus servo (SKU `24702`).
 
-[Try the ST3025 example](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/parts/waveshare-st3025?utm_source=github&lp=simulation&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme#verified-st3025) · [Request a simulation model](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=buy-model&entry=simulation&utm_source=github&lp=simulation&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme)
+- **Phynectra V2 Canonical Page**: https://phynectra.com/en/entities/waveshare-st3025?version=1
+- **Phynectra Entity ID**: `phynectra:entity:waveshare:24702` (`version: 1`)
+- **BAM M6 Asset ID**: `phynectra:robotics:waveshare-st3025-m6` (`version: M05-A01-RC2`)
+- **Machine Discovery**: https://phynectra.com/.well-known/phynectra.json · [OpenAPI](https://phynectra.com/openapi.json) · [Machine Access](https://phynectra.com/machine)
 
-## Try it
+## Try It Locally
 
-Use **Code → Download ZIP** or clone this public repository. No Phynectra account is needed for this copy. Use Python 3.12 and activate a virtual environment before running the commands below.
+Clone this public repository (no Phynectra account required). Use Python 3.12 in a virtual environment:
 
 ```sh
 cd example
@@ -15,34 +18,33 @@ python run.py
 python run.py --fetch-holdout
 ```
 
-The first run produces model predictions for a synthetic command. The replay command fetches the bench archive from its original publisher, checks the archive digest and evaluates the fits against the author's 35 held-out P=8 runs. Mean per-trial joint-angle MAE was 1.5302° for M1 and 1.1373° for M6. M6 had lower MAE on 20 of 35 runs. [Per-trial replay report](example/verification.json) · [Measurement conditions and manifest](example/manifest.json).
+The first command runs a synthetic trajectory prediction. `--fetch-holdout` downloads the bench recording archive directly from the original publisher (`i1Cps`), verifies its SHA-256 digest (`ae103fe4f05d825005944a860c5de0a0505cd629698b3b54f1f8ff0404120017`), and replays the 35 held-out `P=8` pendulum runs in MuJoCo 3.3.7:
+- **BAM M1**: mean per-trial joint-angle MAE **1.5302°**
+- **BAM M6**: mean per-trial joint-angle MAE **1.1373°** (lower MAE than M1 on **20 of 35** runs)
 
-## One measured trajectory and its replay
+[Per-trial replay report](example/verification.json) · [Measurement conditions & manifest](example/manifest.json)
+
+## Programmatic Access via Phynectra V2 API
+
+```bash
+curl -sS "https://phynectra.com/api/v1/catalog/entities/waveshare-st3025?version=1"
+curl -sS "https://phynectra.com/api/v1/catalog/knowledge/st3025-bam-m6?version=M05-A01-RC2"
+```
+
+## One Measured Trajectory and Its Software Replay
 
 ![ST3025 third-party encoder trace and Phynectra BAM M6 software replay for source trial 20260709_031039](./st3025-evidence-m02.png)
 
-The chart uses source trial `waveshare_st3025_m0.528_L0.205_kp8_sin_sin_r1_20260709_031039.json` (0.528 kg load, 12.2 V, P = 8). The bench image is an illustration. The 1.53° (M1) and 1.14° (M6) figures summarize all 35 held-out trials from the documented single-joint setup. [Inspect the per-trial results](example/verification.json) or [request a model for a different part or condition](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=buy-model&entry=assets&lp=simulation&v=outcome&utm_source=github&utm_campaign=round1_us_sg&utm_content=m02_final_p12_github).
+Chart shows source trial `waveshare_st3025_m0.528_L0.205_kp8_sin_sin_r1_20260709_031039.json` (`0.528 kg` payload, `12.2 V`, `P=8`, single-axis pendulum).
 
-## Sources and rights
+## Evidence Role, Sources & Rights
 
-- [BAM source and parameters at commit 279c4828](https://github.com/Rhoban/bam/tree/279c4828c466e7e19b631c45203b0e3582be9869) and [upstream Apache-2.0 license](https://github.com/Rhoban/bam/blob/279c4828c466e7e19b631c45203b0e3582be9869/LICENSE). Credit BAM contributors, including Theo Moore-Calters for ST3025 work. The bundled [BAM license](example/LICENSE-BAM.txt) and [NOTICE](example/NOTICE.txt) identify the upstream files and their provenance.
-- [Original bench release](https://github.com/i1Cps/duck_mini_pro_headless/releases/tag/st3025-bam-data-v1), published by i1Cps. The original measurements remain at the upstream release. This repository includes derived predictions and software replay results.
-- [Waveshare part documentation](https://www.waveshare.com/wiki/ST3025_Servo). This is the source for manufacturer specifications.
-- Phynectra performed the software replay under its former project name, RobotAsset. The bench records describe the fixture and position-control settings, including a supply setting of 11.8–12.2 V. Hardware and firmware revisions are unspecified. The evidence covers single-joint angle response under the documented conditions. Whole-robot behavior, power and thermal performance require separate validation.
+- **BAM parameters & upstream code (`Apache-2.0`)**: [Rhoban/bam @ `279c4828`](https://github.com/Rhoban/bam/tree/279c4828c466e7e19b631c45203b0e3582be9869), credit BAM contributors including Theo Moore-Calters. See [example/LICENSE-BAM.txt](example/LICENSE-BAM.txt) and [example/NOTICE.txt](example/NOTICE.txt).
+- **Original bench recordings (external link only — NOT redistributed here)**: [i1Cps release `st3025-bam-data-v1`](https://github.com/i1Cps/duck_mini_pro_headless/releases/tag/st3025-bam-data-v1). Raw measurements remain at the upstream release because redistribution rights are unverified.
+- **Manufacturer specifications**: [Waveshare ST3025 Wiki](https://www.waveshare.com/wiki/ST3025_Servo).
+- **Phynectra software replay & metadata (`CC-BY-4.0`)**: Derived software comparison against published bench curves in MuJoCo 3.3.7 (not new physical testing). Hardware revision, firmware revision, OEM manufacturing entity, thermal derating, and whole-robot closed-loop validation remain unverified. See [LICENSES.md](LICENSES.md) for per-file terms.
 
-## Request physical assets for your robot
+## Entity Knowledge
 
-- Start with a model number or part type. [Request a missing part](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=new&utm_source=github&lp=research&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme)
-- Request a measurable property or a test condition for a part. [Request measurement data](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=buy-data&entry=assets&utm_source=github&lp=assets&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme)
-- Explore early access to a shared library of physical assets and models. [Request library access](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=asset-library&entry=assets&utm_source=github&lp=assets&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme)
-- You can also email us with the asset or licensing option your team needs. [Contact Phynectra Robotics](mailto:contact@phynectra.com)
-
-If you run the ST3025 kit, you can log the result separately. [Report a run or integration](https://robotasset.qinhuanfireflyhk.chatgpt.site/en/request?intent=golden-trial&entry=part&part=waveshare-st3025&category=actuators&utm_source=github&lp=simulation&v=outcome&utm_campaign=round1_us_sg&utm_content=st3025_readme)
-
-## Contact
-
-[Phynectra Robotics website](https://robotasset.qinhuanfireflyhk.chatgpt.site/en) · [contact@phynectra.com](mailto:contact@phynectra.com)
-
-## Entity knowledge
-
-[Waveshare ST3025 entity record](entities/actuators/waveshare-st3025/README.md). Start with the pinned model, 35-trial holdout and the applicability limits.
+- [Waveshare ST3025 Entity Record](entities/actuators/waveshare-st3025/README.md) · [Open Asset Manifest (`asset.json`)](entities/actuators/waveshare-st3025/asset.json)
+- [Phynectra Physical Knowledge Index](https://github.com/phynectra/physical-knowledge) · [contact@phynectra.com](mailto:contact@phynectra.com)
